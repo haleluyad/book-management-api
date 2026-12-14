@@ -50,7 +50,7 @@ Install Node.js (version 22.9.0 or later) and npm.
 ### Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/haleluyad/book-management-api.git
 ```
 
 Navigate to the project directory:
